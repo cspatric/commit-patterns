@@ -130,7 +130,7 @@ If your project uses [pre-commit](https://pre-commit.com), this repository alrea
 ```yaml
 repos:
   - repo: https://github.com/cspatric/commit-patterns
-    rev: main # or pin a commit SHA
+    rev: v1.0.0
     hooks:
       - id: commit-patterns
 ```
