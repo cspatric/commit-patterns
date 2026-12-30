@@ -1,0 +1,5 @@
+- id: commit-patterns
+  name: Standardize commit messages
+  entry: commit-msg.sh
+  language: script
+  stages: [commit-msg]
